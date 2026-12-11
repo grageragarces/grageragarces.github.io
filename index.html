@@ -344,12 +344,12 @@
           <div class="tab-container">
             <button class="tab active" onclick="showSection('research', this)">Research</button>
             <button class="tab" onclick="showSection('blogs', this)">Blogs</button>
-            <button class="tab" onclick="showSection('podcasts', this)">Podcasts & Talks</button>
+            <button class="tab" onclick="showSection('podcasts', this)">Media & Talks</button>
             <button class="tab" onclick="showSection('open-source', this)">Repos</button>
             <button class="tab" onclick="showSection('news', this)">News</button>
             <button class="tab" onclick="showSection('experience', this)">Experience</button>
-            <button class="tab" onclick="showSection('tutorials', this)">Tutorials & Guides</button>
-            <button class="tab" onclick="showSection('community', this)">Community involvement</button>
+            <button class="tab" onclick="showSection('tutorials', this)">Tutorials</button>
+            <button class="tab" onclick="showSection('community', this)">Community</button>
             <button class="tab desktop-only" onclick="showSection('interest-map', this)">Interest map</button>
           </div>
 
@@ -727,6 +727,89 @@
           </div>
 
           <div id="podcasts" class="content-section">
+            <h3>In the press</h3>
+
+            <div class="blogs-container">
+              <img src="images/press-franksworld.jpg" class="blogs-image" alt="Screenshot of the Frank's World article" />
+              <div class="blogs-text">
+                <a href="https://www.franksworld.com/2026/12/04/breaking-boundaries-maria-gragera-garces-on-resilience-and-the-future-of-quantum-computing/" target="_blank" rel="noopener noreferrer">
+                  <span class="papertitle">Breaking Boundaries: María Gragera Garcés on Resilience and the Future of Quantum Computing</span>
+                </a>
+                <br />
+                By Frank La Vigne in <em>Frank's World</em>, December 2026
+                <p>
+                  Frank's World featured my story, 231 rejections and counting: how I found my way into quantum, being a woman
+                  in the field, and why I believe distributed quantum computing is the way forward. Drawn from my ImpactQuantum
+                  interview with Candace Gillhoolley.
+                </p>
+              </div>
+            </div>
+
+            <div class="blogs-container">
+              <img src="images/press-qz-cut-and-choose.jpg" class="blogs-image" alt="Screenshot of the Quantum Zeitgeist article on the cut-and-choose protocol" />
+              <div class="blogs-text">
+                <a href="https://quantumzeitgeist.com/edinburgh-cut-protocol-guarantee-quantum-entanglement/" target="_blank" rel="noopener noreferrer">
+                  <span class="papertitle">A cut-and-choose protocol could guarantee quantum entanglement quality</span>
+                </a>
+                <br />
+                By Dr. Donovan in <em>Quantum Zeitgeist</em>, November 2026
+                <p>
+                  Quantum Zeitgeist reported on our result that a dishonest node in a quantum network can disguise its lies as
+                  noise, and on the cut-and-choose protocol we designed to certify entanglement anyway, calling it a vital step
+                  toward a functioning quantum internet. From our paper <em>When lies look like noise</em>.
+                </p>
+              </div>
+            </div>
+
+            <div class="blogs-container">
+              <img src="images/press-qz-random-circuits.jpg" class="blogs-image" alt="Screenshot of the Quantum Zeitgeist article on random circuits" />
+              <div class="blogs-text">
+                <a href="https://quantumzeitgeist.com/quantum-circuits-misleading-results/" target="_blank" rel="noopener noreferrer">
+                  <span class="papertitle">Quantum Computer Tests Using Random Circuits Give Misleading Results</span>
+                </a>
+                <br />
+                By Muhammad Rohail T. in <em>Quantum Zeitgeist</em>, May 2026
+                <p>
+                  Quantum Zeitgeist picked up my finding that the random circuits many studies use to benchmark distributed
+                  quantum compilers give misleading results: they inflate costs and get the ranking of partitioning strategies wrong.
+                  From my paper <em>On the Distortion of Partitioning Performance by Random Quantum Circuits</em>.
+                </p>
+              </div>
+            </div>
+
+            <div class="blogs-container">
+              <img src="images/press-qz-zne.jpg" class="blogs-image" alt="Screenshot of the Quantum Zeitgeist article on distributed error mitigation" />
+              <div class="blogs-text">
+                <a href="https://quantumzeitgeist.com/quantum-networks-errors-tackled-noise-reduction-technique/" target="_blank" rel="noopener noreferrer">
+                  <span class="papertitle">Quantum Networks: Noise Reduction Boosts Performance</span>
+                </a>
+                <br />
+                By Muhammad Rohail T. in <em>Quantum Zeitgeist</em>, February 2026
+                <p>
+                  Quantum Zeitgeist highlighted my work on mitigating errors when a computation is split across several quantum
+                  processors: applying zero-noise extrapolation globally scales better than mitigating each device on its own,
+                  cutting errors by up to 48% across six QPUs. From my paper <em>Distributed Quantum Error Mitigation</em>.
+                </p>
+              </div>
+            </div>
+
+            <div class="blogs-container">
+              <img src="images/press-mujeres-a-seguir.jpg" class="blogs-image" alt="Screenshot of the Mujeres a Seguir article, with a photo of the Eurobot team" />
+              <div class="blogs-text">
+                <a href="https://www.mujeresaseguir.com/social/noticia/1109148048615/de-mayor-quiero-ser-ingeniera.1.html" target="_blank" rel="noopener noreferrer">
+                  <span class="papertitle">Yo de mayor quiero ser ingeniera</span>
+                </a>
+                <br />
+                <em>Mujeres a Seguir</em>, September 2017
+                <p>
+                  Mujeres a Seguir published my account of competing at Eurobot, the French robotics cup, with my school team
+                  from Madrid: the only all-girls team, up against engineering students and professionals from across France.
+                  In Spanish.
+                </p>
+              </div>
+            </div>
+
+            <h3>Interviews &amp; talks</h3>
             <p>I sometimes get invited to talk about my research and experience in the quantum field.</p>
             <p>Check out some of my monologues:</p>
             
